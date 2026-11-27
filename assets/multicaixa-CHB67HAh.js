@@ -1,0 +1,1 @@
+var e=`/assets/multicaixa-Dy3bevwF.webp`;export{e as t};

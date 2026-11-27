@@ -1,0 +1,1 @@
+import{r as e,t}from"./react-OrosJ8bI.js";import{t as n}from"./useRouter-B_TkHe8p.js";var r=e(t(),1);function i(e){let t=n();return r.useCallback(n=>t.navigate({...n,from:n.from??e?.from}),[e?.from,t])}export{i as t};
